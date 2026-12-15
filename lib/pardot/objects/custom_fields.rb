@@ -23,7 +23,7 @@ module Pardot
           result ? response[result] : response
         end
 
-        def post(path, params = {}, result = 'user')
+        def post(path, params = {}, result = 'customField')
           response = @client.post 'customField', path, params
           result ? response[result] : response
         end
